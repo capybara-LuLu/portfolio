@@ -1,0 +1,1077 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f7f2">
+<meta name="description" content="夏璐瑶作品集｜浙江大学环境与资源学院研究生，涵盖科研可视化制图、学院官微运营与二十四节气栏目、大型活动全案视觉落地与《科学少年》环保科普撰稿。">
+<title>夏璐瑶｜科研可视化与新媒体视觉设计作品集</title>
+<style>
+:root {
+  --paper: #f6f7f2;
+  --surface: #fcfcf9;
+  --mist: #e8eee7;
+  --band: #edf2eb;
+  --pine: #12372a;
+  --pine-soft: #215140;
+  --ink: #172621;
+  --moss: #4a6157;
+  --ginkgo: #a87221;
+  --ginkgo-bg: #f6efe0;
+  --line: #cad5ca;
+  --line-strong: #9fb0a1;
+  --serif: "Songti SC", "Noto Serif CJK SC", "STSong", "Source Han Serif SC", Georgia, serif;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font: 100%/1.6 var(--sans);
+  scroll-behavior: smooth;
+}
+* { box-sizing: border-box; }
+body, figure, h1, h2, h3, h4, p, ul, dl, dd { margin: 0; }
+html, body { overflow-x: clip; max-width: 100%; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+button:focus-visible, a:focus-visible, input:focus-visible {
+  outline: 2px solid var(--ginkgo);
+  outline-offset: 3px;
+}
+img { display: block; max-width: 100%; }
+
+.rail { width: min(1240px, 91vw); margin-inline: auto; }
+section[id] { scroll-margin-top: 76px; }
+.skip {
+  position: absolute; left: 1rem; top: .5rem; transform: translateY(-200%);
+  z-index: 50; background: var(--pine); color: #fff; padding: .45rem .9rem; font-size: .88rem;
+}
+.skip:focus { transform: none; }
+
+/* Header */
+.site-head {
+  position: sticky; top: 0; z-index: 30;
+  background: rgba(246, 247, 242, .94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.head-inner {
+  height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+}
+.identity {
+  display: inline-flex; align-items: center; gap: .72rem;
+  font-size: 1.02rem; letter-spacing: .06em; font-weight: 600; color: var(--pine);
+}
+.seal {
+  width: 31px; height: 35px; display: grid; place-items: center;
+  background: var(--pine); color: #f6f7f2;
+  font: 600 20px/1 var(--serif);
+  border-radius: 11px 2px 11px 2px;
+}
+.identity small {
+  font-weight: 400; color: var(--moss); font-size: .82rem; letter-spacing: .02em;
+  padding-left: .72rem; border-left: 1px solid var(--line);
+}
+.head-nav { display: flex; align-items: center; gap: 1.85rem; font-size: .92rem; color: var(--ink); }
+.head-nav a { padding-block: .25rem; position: relative; }
+.head-nav a:hover { color: var(--pine); text-decoration: underline; text-underline-offset: 6px; }
+
+/* Hero Exhibition Spread */
+.hero { padding-block: clamp(28px, 3.6vw, 48px) clamp(38px, 4.8vw, 62px); }
+.hero-grid {
+  display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+  border: 1px solid var(--line); background: var(--surface);
+  overflow: hidden;
+}
+.hero-copy {
+  padding: clamp(28px, 3.8vw, 54px) clamp(24px, 3.2vw, 44px);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 24px;
+  border-right: 1px solid var(--line); min-width: 0;
+}
+.hero-org {
+  font-size: .9rem; color: var(--pine); font-weight: 500; margin-bottom: 1.15rem;
+}
+.hero h1 {
+  font-family: var(--serif); font-size: clamp(38px, 4.3vw, 64px);
+  line-height: 1.16; letter-spacing: -.03em; font-weight: 700; color: var(--pine);
+}
+.hero-thesis {
+  margin-top: 1.35rem; color: var(--moss); font-size: .98rem; line-height: 1.85;
+  max-width: 31em; text-wrap: pretty;
+}
+.hero-actions {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; margin-top: 1.6rem;
+}
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: .68rem 1.55rem; background: var(--pine); color: #fff;
+  border: 1px solid var(--pine); border-radius: 999px; font-size: .92rem; font-weight: 500;
+  transition: background-color .18s ease;
+}
+.btn-primary:hover { background: var(--pine-soft); }
+.btn-quiet {
+  font-size: .92rem; color: var(--pine); padding-bottom: 2px;
+  border-bottom: 1px solid var(--line-strong);
+}
+.btn-quiet:hover { border-bottom-color: var(--pine); }
+
+/* Tabular Proof Ledger */
+.ledger {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line); padding-top: 18px; gap: 14px 20px;
+}
+.ledger-item dt { font-size: .78rem; color: var(--moss); }
+.ledger-item dd {
+  font-size: .94rem; font-weight: 600; color: var(--pine);
+  margin-top: 2px; font-variant-numeric: tabular-nums;
+}
+
+/* Hero Right: Interactive 3-World Exhibition Stage */
+.hero-stage {
+  display: grid; grid-template-rows: auto 1fr auto;
+  background: var(--mist); min-width: 0;
+}
+.world-tabs {
+  display: flex; border-bottom: 1px solid var(--line); background: #eff3ee;
+}
+.world-tab {
+  flex: 1; padding: .82rem .75rem; background: transparent; border: 0;
+  border-right: 1px solid var(--line); font-size: .88rem; color: var(--moss);
+  transition: background-color .16s ease, color .16s ease;
+}
+.world-tab:last-child { border-right: 0; }
+.world-tab:hover { color: var(--pine); background: #e6ede5; }
+.world-tab[aria-selected="true"] {
+  background: var(--pine); color: #fff; font-weight: 500;
+}
+.stage-canvas {
+  position: relative; padding: clamp(16px, 2.2vw, 30px);
+  display: flex; align-items: center; justify-content: center;
+  min-height: clamp(320px, 34vw, 430px);
+}
+.triptych {
+  display: grid; grid-template-columns: minmax(0, .74fr) minmax(0, 1.48fr) minmax(0, .74fr);
+  gap: clamp(8px, 1.2vw, 18px); align-items: center; width: 100%;
+}
+.triptych-btn {
+  grid-row: 1; padding: 0; border: 0; background: transparent;
+  height: clamp(185px, 20vw, 290px); cursor: zoom-in; min-width: 0;
+  transition: transform .22s ease;
+}
+.triptych-btn[data-pos="left"] { grid-column: 1; opacity: .88; }
+.triptych-btn[data-pos="center"] { grid-column: 2; height: clamp(280px, 30vw, 390px); opacity: 1; }
+.triptych-btn[data-pos="right"] { grid-column: 3; opacity: .88; }
+.triptych-btn img {
+  width: 100%; height: 100%; object-fit: contain;
+  filter: drop-shadow(0 8px 16px rgba(18, 55, 42, .14));
+}
+.single-stage-btn {
+  width: 100%; height: clamp(280px, 30vw, 390px); padding: 0; border: 0;
+  background: transparent; cursor: zoom-in; display: flex; align-items: center; justify-content: center;
+}
+.single-stage-btn img {
+  max-width: 100%; max-height: 100%; object-fit: contain;
+  border: 1px solid rgba(18, 55, 42, .12);
+  background: #fff;
+  filter: drop-shadow(0 8px 18px rgba(18, 55, 42, .12));
+}
+.stage-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px clamp(16px, 2vw, 24px);
+  background: var(--surface); border-top: 1px solid var(--line);
+}
+.stage-meta { min-width: 0; }
+.stage-meta strong {
+  display: block; font-family: var(--serif); font-size: 1.02rem; color: var(--pine);
+}
+.stage-meta span {
+  display: block; font-size: .8rem; color: var(--moss); margin-top: 1px;
+}
+.sub-switches { display: flex; flex-wrap: wrap; gap: 4px; flex-shrink: 0; }
+.sub-switches button {
+  background: transparent; border: 1px solid var(--line); border-radius: 999px;
+  padding: .28rem .7rem; font-size: .8rem; color: var(--moss);
+}
+.sub-switches button:hover { border-color: var(--pine); color: var(--pine); }
+.sub-switches button[aria-pressed="true"] {
+  background: var(--pine); border-color: var(--pine); color: #fff;
+}
+
+/* Section Headings */
+.sec-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  flex-wrap: wrap; gap: 16px 24px;
+  padding-bottom: 18px; border-bottom: 1px solid var(--line-strong);
+  margin-bottom: 30px;
+}
+.sec-head h2 {
+  font-family: var(--serif); font-size: clamp(1.85rem, 2.8vw, 2.6rem);
+  line-height: 1.2; letter-spacing: -.03em; color: var(--pine); font-weight: 700;
+}
+.sec-note { font-size: .92rem; color: var(--moss); max-width: 36em; margin-top: .35rem; }
+
+/* Filters */
+#work-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.work-filter {
+  background: transparent; border: 1px solid var(--line); border-radius: 999px;
+  padding: .42rem .95rem; font-size: .88rem; color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.work-filter:hover:not(.is-active) { background: var(--mist); border-color: var(--pine); }
+.work-filter.is-active { background: var(--pine); border-color: var(--pine); color: #fff; }
+
+/* Works Section — Editorial Plates */
+.works { padding-block: clamp(16px, 2vw, 28px) clamp(56px, 6vw, 84px); }
+#works-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* Flagship Wide Plate Spread */
+.plate-card {
+  border: 1px solid var(--line); background: var(--surface);
+  display: flex; flex-direction: column; min-width: 0;
+}
+.plate-card.is-featured {
+  grid-column: 1 / -1;
+  display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(0, .78fr);
+}
+.plate-media {
+  background: var(--mist); padding: 18px;
+  display: flex; flex-direction: column; gap: 12px; justify-content: center;
+  min-width: 0;
+}
+.plate-card.is-featured .plate-media {
+  border-right: 1px solid var(--line); padding: 22px;
+}
+.plate-card:not(.is-featured) .plate-media {
+  border-bottom: 1px solid var(--line);
+}
+.plate-hero {
+  position: relative; width: 100%; padding: 0; border: 0; background: transparent;
+  aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center; gap: 12px;
+  overflow: hidden; cursor: zoom-in;
+}
+.plate-hero.pair img { max-width: 48.5%; max-height: 100%; object-fit: contain; }
+.plate-hero.montage img { max-width: 31.5%; max-height: 100%; object-fit: contain; }
+.plate-hero.single img {
+  max-width: 100%; max-height: 100%; object-fit: contain;
+  background: #fff; border: 1px solid rgba(18, 55, 42, .08);
+}
+.plate-hero.pair img, .plate-hero.montage img {
+  background: #fff; border: 1px solid rgba(18, 55, 42, .08);
+}
+.plate-strip {
+  display: flex; gap: 8px; overflow-x: auto; max-width: 100%; padding-bottom: 2px;
+}
+.strip-thumb {
+  flex: 0 0 auto; width: 68px; height: 48px; padding: 2px;
+  background: #fff; border: 1px solid var(--line); overflow: hidden;
+}
+.strip-thumb:hover { border-color: var(--pine); }
+.strip-thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+.plate-body {
+  padding: clamp(20px, 2.4vw, 28px);
+  display: flex; flex-direction: column; justify-content: flex-start; gap: 16px; min-width: 0;
+}
+.plate-foot { margin-top: auto; }
+.plate-tags {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  font-size: .8rem; color: var(--moss);
+}
+.tag-cat {
+  padding: .16rem .58rem; background: var(--mist); color: var(--pine); font-weight: 500;
+}
+.tag-live {
+  padding: .16rem .58rem; background: var(--ginkgo-bg); color: #7b4f10; font-weight: 500;
+}
+.plate-body h3 {
+  font-family: var(--serif); font-size: clamp(1.28rem, 1.7vw, 1.62rem);
+  line-height: 1.32; color: var(--pine); margin-top: 8px; font-weight: 700;
+}
+.plate-brief {
+  font-size: .95rem; color: var(--moss); line-height: 1.78; margin-top: 10px; text-wrap: pretty;
+}
+.spec-list {
+  border-top: 1px solid var(--line); padding-top: 12px;
+  display: grid; gap: 8px; font-size: .86rem;
+}
+.spec-row {
+  display: grid; grid-template-columns: 4.8em minmax(0, 1fr); gap: 8px;
+}
+.spec-row dt { color: var(--moss); }
+.spec-row dd { color: var(--ink); line-height: 1.55; }
+.plate-card.is-featured .plate-body { justify-content: center; gap: 18px; }
+.plate-card.is-featured .plate-foot { margin-top: 4px; }
+.plate-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding-top: 12px; border-top: 1px solid var(--line);
+}
+.open-plate-btn {
+  padding: .48rem 1.05rem; border: 1px solid var(--pine); background: transparent;
+  color: var(--pine); border-radius: 999px; font-size: .86rem; font-weight: 500;
+  transition: background-color .16s ease, color .16s ease;
+}
+.open-plate-btn:hover { background: var(--pine); color: #fff; }
+.plate-count { font-size: .82rem; color: var(--moss); font-variant-numeric: tabular-nums; }
+
+/* Interactive Photoshop Before/After Slider inside Specimen Card */
+.compare-box {
+  position: relative; width: 100%; aspect-ratio: 1200 / 899;
+  overflow: hidden; background: #111; border: 1px solid rgba(18, 55, 42, .14);
+  user-select: none;
+}
+.compare-box img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  pointer-events: none;
+}
+.compare-after-wrap {
+  position: absolute; inset: 0; clip-path: inset(0 0 0 52%);
+}
+.compare-divider {
+  position: absolute; top: 0; bottom: 0; left: 52%; width: 2px;
+  background: #fff; pointer-events: none;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .25);
+}
+.compare-handle {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--pine); color: #fff; border: 2px solid #fff;
+  display: grid; place-items: center; font-size: 12px; font-weight: 700;
+}
+.compare-label {
+  position: absolute; bottom: 10px; padding: 3px 9px;
+  font-size: .76rem; background: rgba(18, 55, 42, .85); color: #fff;
+  pointer-events: none;
+}
+.compare-label.left { left: 10px; }
+.compare-label.right { right: 10px; background: rgba(23, 38, 33, .88); }
+.compare-range {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  opacity: 0; cursor: ew-resize; margin: 0;
+}
+.compare-hint { font-size: .8rem; color: var(--moss); text-align: center; }
+
+/* Onsite Live Landing Gallery */
+.onsite {
+  background: var(--band); border-block: 1px solid var(--line);
+  padding-block: clamp(48px, 5.5vw, 76px);
+}
+.onsite-grid {
+  display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 18px;
+}
+.onsite-item {
+  grid-column: span 4; display: flex; flex-direction: column;
+  padding: 0; border: 1px solid var(--line); background: var(--surface);
+  text-align: left; overflow: hidden; cursor: zoom-in;
+}
+.onsite-item.is-wide { grid-column: span 6; }
+.onsite-photo {
+  width: 100%; aspect-ratio: 4 / 4.6; overflow: hidden; background: #dce4dc;
+}
+.onsite-item.is-wide .onsite-photo { aspect-ratio: 16 / 10; }
+.onsite-photo img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .28s ease;
+}
+.onsite-item:hover .onsite-photo img { transform: scale(1.025); }
+.onsite-cap {
+  padding: 12px 15px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+}
+.onsite-cap strong { font-size: .92rem; color: var(--pine); font-weight: 600; }
+.onsite-cap span { font-size: .78rem; color: var(--moss); white-space: nowrap; }
+
+/* Experience Chronological Ledger */
+.experience { padding-block: clamp(52px, 5.8vw, 80px); }
+.term {
+  display: grid; grid-template-columns: minmax(190px, .42fr) minmax(0, 1.58fr);
+  gap: 24px; padding-top: 26px; border-top: 1px solid var(--line);
+}
+.term + .term { margin-top: 28px; }
+.term-year {
+  font-family: var(--serif); font-size: clamp(1.55rem, 2.1vw, 2rem);
+  color: var(--pine); line-height: 1.25; font-variant-numeric: tabular-nums;
+}
+.term-year small {
+  display: block; font-family: var(--sans); font-size: .84rem; color: var(--moss); margin-top: 4px;
+}
+.role { padding-bottom: 22px; }
+.role + .role { padding-top: 22px; border-top: 1px solid var(--line); }
+.role:last-child { padding-bottom: 0; }
+.role-head {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap;
+}
+.role h3 { font-size: 1.14rem; color: var(--ink); font-weight: 650; }
+.role-date { font-size: .88rem; color: var(--moss); font-variant-numeric: tabular-nums; }
+.role p { margin-top: .55rem; font-size: .96rem; color: var(--moss); line-height: 1.82; max-width: 52em; }
+.role-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: .7rem; }
+.role-link {
+  background: transparent; border: 0; border-bottom: 1px solid var(--line-strong);
+  padding: 0 0 1px; font-size: .86rem; color: var(--pine);
+}
+.role-link:hover { border-bottom-color: var(--pine); }
+
+/* Skills Craft Matrix */
+.skills {
+  padding-block: clamp(46px, 5vw, 72px);
+  background: var(--surface); border-top: 1px solid var(--line);
+}
+.tools-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line); border-left: 1px solid var(--line);
+}
+.tool-cell {
+  padding: 22px 24px;
+  border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.tool-cell dt {
+  font-family: var(--serif); font-size: 1.15rem; font-weight: 700; color: var(--pine);
+}
+.tool-cell dt small {
+  font-family: var(--sans); font-size: .8rem; font-weight: 400; color: var(--moss); margin-left: .45rem;
+}
+.tool-cell dd { margin-top: .55rem; font-size: .92rem; color: var(--moss); line-height: 1.72; }
+
+/* Footer */
+footer { border-top: 1px solid var(--line); background: var(--paper); }
+.foot {
+  min-height: 70px; display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: space-between; gap: 12px; font-size: .88rem; color: var(--moss);
+}
+.foot a { color: var(--pine); border-bottom: 1px solid var(--line-strong); }
+
+/* Museum Lightbox Dialog */
+#viewer {
+  background: var(--paper); color: var(--ink); border: 1px solid var(--line-strong);
+  border-radius: 6px; padding: 0;
+  width: min(1080px, 95vw); max-width: 95vw; max-height: 94dvh;
+  overscroll-behavior: contain;
+}
+#viewer[open] { display: grid; grid-template-rows: auto 1fr auto; }
+#viewer::backdrop { background: rgba(12, 31, 24, .82); backdrop-filter: blur(3px); }
+.v-head {
+  padding: 18px 22px 14px; border-bottom: 1px solid var(--line); background: var(--surface);
+  display: flex; justify-content: space-between; align-items: start; gap: 16px;
+}
+.v-head h2 { font-family: var(--serif); font-size: 1.4rem; color: var(--pine); line-height: 1.3; }
+.v-head p { margin-top: 5px; font-size: .9rem; color: var(--moss); line-height: 1.65; max-width: 56em; }
+.v-head-actions { display: flex; gap: 8px; flex-shrink: 0; }
+.v-btn {
+  padding: .38rem .88rem; border: 1px solid var(--line-strong); border-radius: 999px;
+  background: var(--surface); font-size: .84rem; color: var(--ink); white-space: nowrap;
+}
+.v-btn:hover { border-color: var(--pine); color: var(--pine); }
+.v-btn[aria-pressed="true"] { background: var(--pine); border-color: var(--pine); color: #fff; }
+.v-btn:disabled { opacity: .42; cursor: default; }
+
+.v-stage {
+  background: #e5ebe4; overflow: auto; display: flex; align-items: center; justify-content: center;
+  padding: 14px; min-height: 280px; max-height: 58vh;
+}
+.v-stage img {
+  max-width: 100%; max-height: calc(58vh - 28px); object-fit: contain;
+  background: #fff; box-shadow: 0 4px 18px rgba(18, 55, 42, .12);
+}
+.v-stage.is-zoomed {
+  display: block; text-align: center; cursor: zoom-out;
+}
+.v-stage.is-zoomed img {
+  max-width: none; max-height: none; width: min(1450px, 165%); height: auto; margin-inline: auto;
+}
+
+.v-foot {
+  background: var(--surface); border-top: 1px solid var(--line);
+  padding: 12px 22px 16px; display: flex; flex-direction: column; gap: 12px;
+}
+.v-nav {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+#viewer-caption { font-size: .9rem; color: var(--ink); line-height: 1.55; flex: 1; min-width: 0; }
+.v-pager { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+#viewer-index { font-size: .84rem; color: var(--moss); font-variant-numeric: tabular-nums; min-width: 3.4em; text-align: center; }
+.v-thumbs {
+  display: flex; gap: 8px; overflow-x: auto; padding-top: 8px; border-top: 1px solid var(--line);
+}
+.v-thumb {
+  flex: 0 0 auto; width: 74px; height: 52px; padding: 2px;
+  border: 2px solid transparent; background: var(--mist); overflow: hidden; opacity: .72;
+}
+.v-thumb:hover { opacity: 1; }
+.v-thumb[aria-current="true"] { border-color: var(--pine); opacity: 1; background: #fff; }
+.v-thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+@media (max-width: 1024px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-copy { border-right: 0; border-bottom: 1px solid var(--line); }
+  .plate-card.is-featured { grid-template-columns: minmax(0, 1fr); }
+  .plate-card.is-featured .plate-media { border-right: 0; border-bottom: 1px solid var(--line); }
+  .onsite-item, .onsite-item.is-wide { grid-column: span 6; }
+  .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .identity small { display: none; }
+  .head-nav { gap: 1rem; font-size: .86rem; }
+  #works-grid { grid-template-columns: minmax(0, 1fr); }
+  .onsite-item, .onsite-item.is-wide { grid-column: span 12; }
+  .term { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .tools-grid { grid-template-columns: minmax(0, 1fr); }
+  .triptych { grid-template-columns: minmax(0, 1fr); }
+  .triptych-btn[data-pos="left"], .triptych-btn[data-pos="right"] { display: none; }
+  .triptych-btn[data-pos="center"] { grid-column: 1; height: clamp(240px, 44vh, 330px); }
+  .stage-bar { flex-direction: column; align-items: start; }
+  .v-head { flex-direction: column; padding: 14px 16px; }
+  .v-foot { padding: 10px 16px 14px; }
+}
+@media (max-width: 520px) {
+  .rail { width: min(1240px, 92vw); }
+  .head-inner { height: 56px; gap: .5rem; }
+  .identity { gap: .45rem; font-size: .94rem; letter-spacing: .02em; }
+  .seal { width: 26px; height: 30px; font-size: 17px; }
+  .head-nav { gap: .62rem; font-size: .8rem; white-space: nowrap; }
+  .hero-copy { padding: 22px 18px; }
+  .hero h1 { font-size: clamp(32px, 9.2vw, 44px); }
+  .ledger { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .world-tab { font-size: .78rem; padding: .68rem .35rem; }
+  .plate-media { padding: 14px; }
+  .plate-body { padding: 18px; }
+  .onsite-cap { flex-direction: column; gap: 2px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#works">跳到作品图版</a>
+<header class="site-head">
+  <div class="rail head-inner">
+    <a class="identity" href="#top" aria-label="夏璐瑶作品集首页">
+      <span class="seal" aria-hidden="true">夏</span>
+      <span>夏璐瑶</span>
+      <small>浙江大学环境与资源学院</small>
+    </a>
+    <nav class="head-nav" aria-label="主导航">
+      <a href="#works">作品图版</a>
+      <a href="#onsite">落地实景</a>
+      <a href="#experience">任职履历</a>
+      <a href="#skills">创作工具</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero rail" aria-labelledby="cover-title">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div>
+          <p class="hero-org">浙江大学环境与资源学院｜资源利用与植物保护研究生</p>
+          <h1 id="cover-title">科研可视化与<br>新媒体视觉设计</h1>
+          <p class="hero-thesis">夏璐瑶，学院研博会宣传部部长、原团委新媒体中心视传部部长。擅长将复杂的微生物代谢与生态研究转化为清晰图版，也长期负责学院官微、学术论坛与大型活动从设计定稿到线下落地的全流程视觉制作。</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#works">浏览全部图版</a>
+            <a class="btn-quiet" href="#onsite">查看线下落地实景</a>
+          </div>
+        </div>
+        <dl class="ledger" aria-label="关键传播与作品数据">
+          <div class="ledger-item"><dt>官微节气栏目</dt><dd>7 期连载，阅读超 1,000</dd></div>
+          <div class="ledger-item"><dt>活动推文阅读</dt><dd>合唱赛 864 / 土壤日 589</dd></div>
+          <div class="ledger-item"><dt>正刊科普发表</dt><dd>《科学少年》2025.09 跨页</dd></div>
+          <div class="ledger-item"><dt>作品集全览</dt><dd>11 组专题（含 11 帧实拍）</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-stage" aria-label="交互代表作展台">
+        <div class="world-tabs" role="tablist" aria-label="切换封面展示主题">
+          <button type="button" class="world-tab" role="tab" data-world="0" aria-selected="true">二十四节气海报</button>
+          <button type="button" class="world-tab" role="tab" data-world="1" aria-selected="false">科研机制与摘要</button>
+          <button type="button" class="world-tab" role="tab" data-world="2" aria-selected="false">大型活动落地</button>
+        </div>
+        <div class="stage-canvas" id="hero-canvas"></div>
+        <div class="stage-bar">
+          <div class="stage-meta">
+            <strong id="hero-item-name" aria-live="polite"></strong>
+            <span id="hero-item-note"></span>
+          </div>
+          <div class="sub-switches" id="hero-sub-switches" role="group" aria-label="切换当前主题内的展品"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="works rail" id="works" aria-labelledby="works-title">
+    <div class="sec-head">
+      <div>
+        <h2 id="works-title">精选作品图版</h2>
+        <p class="sec-note">收录研究生阶段科研制图、官微栏目、活动视觉与科普写作全部代表作；点击任意图版可放大原图细节并浏览全套交付稿。</p>
+      </div>
+      <div id="work-filters" role="group" aria-label="按作品类别筛选"></div>
+    </div>
+    <div id="works-grid"></div>
+  </section>
+
+  <section class="onsite" id="onsite" aria-labelledby="onsite-title">
+    <div class="rail">
+      <div class="sec-head">
+        <div>
+          <h2 id="onsite-title">从屏幕到现场</h2>
+          <p class="sec-note">设计稿之外的真实落地记录——涵盖大型报告厅背景墙、门型展架、印刷折页、展厅整组展板与晚会现场播映。</p>
+        </div>
+      </div>
+      <div class="onsite-grid" id="onsite-grid"></div>
+    </div>
+  </section>
+
+  <section class="experience rail" id="experience" aria-labelledby="exp-title">
+    <div class="sec-head">
+      <div>
+        <h2 id="exp-title">任职履历与运营实绩</h2>
+        <p class="sec-note">完整覆盖 2025 至 2027 两学年学院宣传统筹、视觉制作、官微审校与党团工作记录。</p>
+      </div>
+    </div>
+
+    <div class="term">
+      <div class="term-year">2026 — 2027<small>本学年任职</small></div>
+      <div>
+        <article class="role">
+          <div class="role-head"><h3>学院研博会宣传部部长</h3><span class="role-date">2026.10 至今</span></div>
+          <p>统筹 5 名部员日常轮值与排期，负责秀米图文初审，协调供稿部门与学院老师完成终审及官微发布（绑定为“浙江大学环境与资源学院”官方公众号运营者，账号累计 300 篇原创、9,187 赞）。任内主导“青松 Friday”交流会海报、四页折页、双版投屏与展架全套视觉落地，统筹 2026“和鸣山海 声赴新程”新生合唱赛大型背景墙、展架、节目单与证书设计，并制作青绿水彩版研博会招新海报及官方邀请函。</p>
+          <div class="role-links">
+            <button type="button" class="role-link" data-open="friday">查看青松 Friday 全案</button>
+            <button type="button" class="role-link" data-open="chorus">查看合唱赛双年度物料</button>
+            <button type="button" class="role-link" data-open="campaign">查看招新与邀请函</button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="term">
+      <div class="term-year">2025 — 2026<small>上一学年任职</small></div>
+      <div>
+        <article class="role">
+          <div class="role-head"><h3>团委新媒体中心视传部部长（任职考核优秀）</h3><span class="role-date">2025.10 — 2026.08</span></div>
+          <p>负责学院官微日常视觉设计、推文配图、图片精修与素材归档，完成十余项宣传任务（累计投入约 60 小时）。持续运营二十四节气海报栏目 7 期，系列阅读量超 1,000；独立完成世界土壤日海报（推文阅读 589）与 2025 新生合唱赛背景墙及海报（推文阅读 864）；配合 Nature Plants 科研喜报、优青项目（海外）、“青山讲堂”院士报告会、学术夏令营、校友返校、篮球赛及院史征集等推文视觉与整理。</p>
+          <div class="role-links">
+            <button type="button" class="role-link" data-open="season">查看节气与官微运营</button>
+            <button type="button" class="role-link" data-open="campaign">查看世界土壤日海报</button>
+          </div>
+        </article>
+        <article class="role">
+          <div class="role-head"><h3>学院研博会宣传部干事</h3><span class="role-date">2025.10 — 2026.10</span></div>
+          <p>牵头完成首届“环析至理，资绘宏图”最美科技绘图大赛获奖作品展板设计与线下展厅布置（官微展示推文阅读 517）；负责 2026“环聚山河韵，资泽贺锦年”学院新年晚会开幕祝福视频剪辑；承担浙大环资与重庆大学环生学院校际新年祝福视频及海外学子祝福征集邀请函制作。</p>
+          <div class="role-links">
+            <button type="button" class="role-link" data-open="exhibition">查看科技绘图展陈</button>
+            <button type="button" class="role-link" data-open="gala">查看新年晚会与邀请函</button>
+          </div>
+        </article>
+        <article class="role">
+          <div class="role-head"><h3>土水所第二党支部学习委员（班团骨干考核良好）</h3><span class="role-date">2025 — 2026 学年</span></div>
+          <p>协助支部开展理论学习组织、会议记录与学习资料整理，年度考核良好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills" aria-labelledby="skills-title">
+    <div class="rail">
+      <div class="sec-head">
+        <div>
+          <h2 id="skills-title">工具与专业能力</h2>
+          <p class="sec-note">兼顾科研图谱规范性与新媒体传播效率，全流程留存可复用矢量与分层源稿。</p>
+        </div>
+      </div>
+      <dl class="tools-grid">
+        <div class="tool-cell"><dt>Illustrator<small>Ai</small></dt><dd>科研图形摘要、细胞完整代谢网络重建、单细胞测序多面板字体与对齐精修、系统发育树排版及大型活动矢量物料。</dd></div>
+        <div class="tool-cell"><dt>Photoshop<small>Ps</small></dt><dd>植物样本发丝级精细抠图与根须修边、纯色背景替换与 1cm 比例尺排版、二十四节气系列海报与巨幅喷绘合成。</dd></div>
+        <div class="tool-cell"><dt>BioRender</dt><dd>快速构建课题组 DBTL 研究框架图、土壤碳氮磷元素循环示意及微生物生态机制模块图。</dd></div>
+        <div class="tool-cell"><dt>Premiere Pro<small>Pr</small></dt><dd>多来源晚会祝福素材整理、声画节奏剪辑、片头包装封装与校际交流视频成片输出。</dd></div>
+        <div class="tool-cell"><dt>官微运营与秀米</dt><dd>学院官方公众号日常审校发布、5 人宣传团队轮值统筹、栏目化视觉规范沉淀与多场景传播拆解。</dd></div>
+        <div class="tool-cell"><dt>环保科普撰稿</dt><dd>具备扎实环境学科背景，能将塑料降解、生态监测等专业议题转化为青少年可读的期刊专题（《科学少年》发表）。</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="rail foot">
+    <span>夏璐瑶｜浙江大学环境与资源学院｜研究生阶段完整作品集</span>
+    <a href="#top">回到页首</a>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-labelledby="viewer-title" aria-describedby="viewer-summary">
+  <div class="v-head">
+    <div>
+      <h2 id="viewer-title"></h2>
+      <p id="viewer-summary"></p>
+    </div>
+    <div class="v-head-actions">
+      <button type="button" class="v-btn" id="viewer-zoom" aria-pressed="false">放大细节</button>
+      <button type="button" class="v-btn" data-close aria-label="关闭作品详情">关闭</button>
+    </div>
+  </div>
+  <div class="v-stage" id="viewer-stage">
+    <img id="viewer-image" alt="">
+  </div>
+  <div class="v-foot">
+    <div class="v-nav">
+      <span id="viewer-caption" aria-live="polite"></span>
+      <div class="v-pager">
+        <button type="button" class="v-btn" data-prev aria-label="上一张作品图">上一张</button>
+        <span id="viewer-index" aria-live="polite"></span>
+        <button type="button" class="v-btn" data-next aria-label="下一张作品图">下一张</button>
+      </div>
+    </div>
+    <div class="v-thumbs" id="viewer-thumbs" aria-label="切换本组作品图版"></div>
+  </div>
+</dialog>
+
+<script>
+const portfolioImages = {"chorus25-backdrop":"images/chorus25-backdrop.jpg","chorus25-post":"images/chorus25-post.jpg","chorus25-poster":"images/chorus25-poster.jpg","chorus26-backdrop":"images/chorus26-backdrop.jpg","chorus26-cert":"images/chorus26-cert.jpg","chorus26-prog1":"images/chorus26-prog1.jpg","chorus26-prog2":"images/chorus26-prog2.jpg","comm-metab":"images/comm-metab.jpg","comm-ns8":"images/comm-ns8.jpg","comm-ns8-ai":"images/comm-ns8-ai.jpg","comm-ringtree":"images/comm-ringtree.jpg","comm-scrna1":"images/comm-scrna1.jpg","comm-scrna2":"images/comm-scrna2.jpg","comm-slurry":"images/comm-slurry.jpg","exhibit-board":"images/exhibit-board.jpg","exhibit-post":"images/exhibit-post.jpg","friday-fold1":"images/friday-fold1.jpg","friday-fold2":"images/friday-fold2.jpg","friday-fold4":"images/friday-fold4.jpg","friday-poster":"images/friday-poster.jpg","friday-ppt-guests":"images/friday-ppt-guests.jpg","friday-ppt-wide":"images/friday-ppt-wide.jpg","gala-invite":"images/gala-invite.jpg","gala-invite-txt":"images/gala-invite-txt.jpg","gala-stage":"images/gala-stage.jpg","gala-video":"images/gala-video.jpg","invite-cover":"images/invite-cover.jpg","invite-inner":"images/invite-inner.jpg","lab-cosmos":"images/lab-cosmos.jpg","lab-framework":"images/lab-framework.jpg","lab-soil":"images/lab-soil.jpg","live-chorus25-easel":"images/live-chorus25-easel.jpg","live-chorus25-wall":"images/live-chorus25-wall.jpg","live-chorus26-stand":"images/live-chorus26-stand.jpg","live-chorus26-wall":"images/live-chorus26-wall.jpg","live-exhibit-hall":"images/live-exhibit-hall.jpg","live-friday-banner":"images/live-friday-banner.jpg","live-friday-easel":"images/live-friday-easel.jpg","live-friday-hand":"images/live-friday-hand.jpg","live-friday-room":"images/live-friday-room.jpg","live-recruit":"images/live-recruit.jpg","recruit-poster":"images/recruit-poster.jpg","season-cold":"images/season-cold.jpg","season-heavy":"images/season-heavy.jpg","season-insects":"images/season-insects.jpg","season-lidong-post":"images/season-lidong-post.jpg","season-snow":"images/season-snow.jpg","season-spring":"images/season-spring.jpg","season-winter":"images/season-winter.jpg","season-winter-post":"images/season-winter-post.jpg","soil-post":"images/soil-post.jpg","soil-poster":"images/soil-poster.jpg","spec-after":"images/spec-after.jpg","spec-before":"images/spec-before.jpg","spec-ruler":"images/spec-ruler.jpg","teens-byline":"images/teens-byline.jpg","teens-cover":"images/teens-cover.jpg","teens-editor":"images/teens-editor.jpg","teens-spread":"images/teens-spread.jpg","thesis-heatmap":"images/thesis-heatmap.jpg","thesis-map":"images/thesis-map.jpg","thesis-metabolism":"images/thesis-metabolism.jpg","thesis-tree":"images/thesis-tree.jpg","wechat-account":"images/wechat-account.jpg","wechat-bind":"images/wechat-bind.jpg"};
+const projects = [{"id":"lab","title":"课题组科研机制图与研究框架","category":"科研制图","featured":true,"hasLive":false,"deliverables":"科研图形摘要、论文框架图、汇报机制图","tools":"Illustrator、BioRender","impact":"宇宙微生物摘要图迭代至第五版，保留完整矢量源稿","brief":"将宏大宇宙学类比、合成菌群 DBTL 闭环框架与土壤碳氮磷循环转化为层级清晰的学术视觉表达。","summary":"宇宙微生物科研摘要图历经五轮打磨，以宇宙大爆炸为主轴，将六组宇宙演化现象与微生物生态学概念上下对照编排。课题组论文框架图以中心 DBTL 循环串联 Design、Build、Test、Learn 四大模块；土壤元素循环图则面向 2026 年 4 月课题组学术汇报，直观呈现微生物驱动下的碳、氮、磷转化关系。","cover":["lab-cosmos"],"strip":["lab-cosmos","lab-framework","lab-soil"],"images":[["lab-cosmos","宇宙微生物科研摘要图（第五版）。个人独立完成概念视觉化、矢量绘制与排版，留有可编辑 Illustrator 源稿。"],["lab-framework","课题组论文 DBTL 研究框架图。围绕 Design—Build—Test—Learn 闭环重构四象限视觉逻辑与图表美化。"],["lab-soil","土壤碳、氮、磷循环示意图。用于 2026 年 4 月课题组学术汇报，负责元素图标搭配与版式编排。"]]},{"id":"thesis","title":"个人学术论文核心图版","category":"科研制图","featured":false,"hasLive":false,"deliverables":"细胞代谢全图、系统发育树、热图、全球生境分布图","tools":"Illustrator、科研生信出图精修","impact":"覆盖单菌代谢通路重建、进化分类、基因组比较与宏观地理分布四类高阶学术图谱","brief":"围绕个人微生物生态研究，独立完成细胞完整代谢通路重建图、环形进化树、ANI/AAI 组合热图及全球分布云雨图。","summary":"个人学位论文配套的四个核心图版：完整细胞代谢重建图将膜转运蛋白、呼吸链复合物 I–V、糖酵解、TCA 循环、脂肪酸合成及碳氮硫磷代谢纳入统一视觉体系；环形系统发育树与 ANI/AAI 组合热图共享一致的属级色板与 MAG 星标体系；全球分布地图与生境云雨图清晰揭示跨生境丰度格局。","cover":["thesis-metabolism"],"strip":["thesis-metabolism","thesis-tree","thesis-heatmap","thesis-map"],"images":[["thesis-metabolism","个人论文图版：细胞代谢网络与根际互作机制重建全图，统一标注不同 MAG 谱系中的通路检出率。"],["thesis-tree","个人论文图版：环形系统发育树，以属级色带、SH-aLRT/UFBoot 分支支持率与红色星标突出目标 MAG。"],["thesis-heatmap","个人论文图版：ANI 与 AAI 组合基因组相似度热图，沿用与进化树一致的属级色系便于跨图对照。"],["thesis-map","个人论文图版：全球生境分布地图与八类生境相对丰度云雨图（Soil、Plant、Sediment 等）。"]]},{"id":"specimen","title":"植物样本精细抠图与标尺排版","category":"科研制图","featured":false,"hasLive":false,"isComparison":true,"deliverables":"黑底精细修边成图、白底红线基准与 1cm 比例尺排版、PSD 源文件","tools":"Photoshop","impact":"完整保留细长叶尖、稻穗与须根细节，满足表型论文发表要求","brief":"从纹理杂乱的地面背景中手工精细分离植株，处理细碎根须与叶尖边缘，并完成多株对齐与比例尺标注。","summary":"左右拖动下方对比条，即可直观查看同一组水稻/禾本科样本从原始水泥地面照片到纯黑背景精修图的前后变化——叶尖、穗部与密集根系毛刺均被细致清理。另附一组四株幼苗并排样本，更换纯白背景后以红色基部对齐线与 1cm 标尺清晰展示株高与根长差异，全套保留分层 PSD 源稿。","cover":["spec-before","spec-after"],"strip":["spec-before","spec-after","spec-ruler"],"images":[["spec-before","原始实拍照片：植物样本直接平铺于纹理杂乱的实验室地面，背景干扰强。"],["spec-after","Photoshop 精细抠图成图：清除边缘多余杂叶与碎屑，完整保留细长叶片与根系结构并替换纯黑背景。"],["spec-ruler","多样本表型对比排版：四株幼苗去底换白、以红色根茎基准线统一对齐，并加注 1cm 比例尺。"]]},{"id":"commission","title":"协作论文图形摘要与高阶多面板排版","category":"科研制图","featured":false,"hasLive":false,"deliverables":"Graphical Abstract、细胞代谢图、单细胞多面板精修、6 环进化树排版","tools":"Illustrator","impact":"交付可编辑 AI 源稿与期刊投稿级高清 PDF/JPG","brief":"面向农业环境与生物医学多学科论文，承担图形摘要绘制、复杂代谢通路整理及期刊投稿前多面板字体版式精修。","summary":"涵盖四类典型科研协作制图：玉米内生菌 NS8 降解烟嘧磺隆与根际菌群重塑双模块图形摘要（附 Illustrator 矢量画板实证）、除草剂降解与氧化应激完整细胞代谢通路图、含十余万细胞 UMAP/点图/箱线图/热图的三页单细胞测序字体与对齐修订稿、以及农牧浆液机器学习减排图形摘要与 6 环进化树多图例规范化排版。","cover":["comm-ns8","comm-metab"],"strip":["comm-ns8","comm-metab","comm-scrna1","comm-ringtree"],"images":[["comm-ns8","协作论文图形摘要最终版：Module A（内生菌 NS8 降解烟嘧磺隆机制）与 Module B（根际微生物群落重塑）。"],["comm-ns8-ai","Illustrator 矢量工作区实证：展示可编辑画板与图层组织，体现严谨的科研矢量交付流程。"],["comm-metab","协作论文细胞代谢全图：整合烟嘧磺隆/氟磺胺草醚降解、糖酵解、TCA 循环、硫代谢与氧化应激通路。"],["comm-scrna1","单细胞测序论文多面板字体排版修订（图 A–C）：105,685 个上皮细胞 UMAP、表达程序与分化轨迹精准对齐。"],["comm-scrna2","单细胞测序论文多面板字体排版修订（图 D–H）：T/NK 细胞亚群气泡图、箱线图与统计显著性标注统一规范。"],["comm-ringtree","协作论文 6 环系统发育树规范排版：重新梳理右侧 6 组多维图例对齐关系与视觉重心。"],["comm-slurry","协作论文图形摘要：基于机器学习与全球观测数据的农牧浆液分区管理协同减排 NH₃ 与 N₂O。"]]},{"id":"teens","title":"《科学少年》环保科普正刊约稿","category":"官微与科普","featured":false,"hasLive":false,"deliverables":"国家正规期刊整跨页科普专题稿（约 1,800 字）","tools":"科普写作、学术知识面向青少年转译","impact":"刊于《课堂内外·科学少年》2025 年 9 月刊，获责编高度认可并邀约续写","brief":"以“璐璐”署名受邀为“少年记者会”栏目撰稿《科技助力，才是环保最优解！》，用 5 个生活提问拆解前沿环保科技。","summary":"2025 年 9 月发表于国家正规科普刊物《课堂内外·科学少年》（初中版，ISSN 1007-4880）第 18–19 页。文章以少年记者的五个真实提问串联全文，将塑料微生物降解、PLA 可降解吸管工业堆肥条件、城市热岛降温、新能源电池金属回收与 AI 生态监测转化为生动易懂的青少年语言，获责编罗豫评价“完成度非常高、语言表达非常活泼，很适合目标读者阅读”。","cover":["teens-spread"],"strip":["teens-spread","teens-cover","teens-byline","teens-editor"],"images":[["teens-spread","2025 年 9 月刊第 18–19 页整跨页实拍：《科技助力，才是环保最优解！》，以 Q1–Q5 问答结构铺陈全文。"],["teens-cover","刊载本期约稿的《课堂内外·科学少年》初中版 2025 年第 9 期杂志封面。"],["teens-byline","第 18 页刊页特写，清晰可见“文 / 璐璐”署名及嘉宾简介（西南大学资源环境学院毕业、挑战杯国铜）。"],["teens-editor","《科学少年》责编罗豫微信审稿反馈：肯定首次科普撰稿完成度高、文风活泼，并主动邀约后续继续供稿。"]]},{"id":"season","title":"学院官微运营与二十四节气栏目","category":"官微与科普","featured":true,"hasLive":false,"deliverables":"7 期节气竖版海报、可复用 PSD 模板、官微日常运营","tools":"Photoshop、秀米、微信公众号后台","impact":"节气栏目连续推送 7 期、系列阅读量超 1,000；参与运营 300 篇原创学院官微","brief":"担任视传部部长及官微运营者期间，把节气海报打造成可识别的学院视觉 IP，兼顾手机阅读体验与持续复用。","summary":"围绕浙江大学环境与资源学院官方微信公众号的时令节点，连续策划并制作立冬、小雪、大雪、冬至、大寒、立春、惊蛰 7 期节气海报，累计阅读量超过 1,000（冬至单篇 230 阅读、立冬 17 赞）。版式固定学院标识、竖幅构图、手写节气题字与底部公历农历落款，随季候切换雪覆田垄、冬夜村落、嫩绿枝叶与暖色花田，并沉淀完整 PSD 源文件。","cover":["season-snow","season-spring","season-insects"],"strip":["season-snow","season-heavy","season-winter","season-cold","season-spring","season-insects"],"images":[["season-spring","立春海报。嫩绿枝叶与初绽春花，官微推文《立春｜一候东风解，冻土发新机》（阅读 166）。"],["season-insects","惊蛰海报。暖色花田与热气球升空意象，官微推文《惊蛰｜一候桃始华，惊雷醒春魂》（阅读 123）。"],["season-snow","小雪海报。雪覆田垄与远山，配明代徐渭《小雪》诗句，官微推文阅读 80。"],["season-heavy","大雪海报。暮色雪村与松林，官微推文《大雪｜雪深风更烈，天地入冬藏》（阅读 156）。"],["season-winter","冬至海报。蓝白静谧雪村，官微推文《冬至｜日南逢至日，人间小团圆》（阅读 230，系列单篇最高）。"],["season-cold","大寒海报。穿行林海雪原的列车与落日余晖。"],["season-lidong-post","官微推文实绩：《立冬｜秋叶尽归根，环资守绿源》（2025 年 11 月 7 日发布，阅读 146，赞 17）。"],["wechat-account","“浙江大学环境与资源学院”官方微信公众号主页（累计 300 篇原创内容，获 9,187 赞、2,062 在看）。"],["wechat-bind","学院官方微信公众号运营者绑定证明，负责日常秀米初审、视觉把关与推送发布。"]]},{"id":"friday","title":"青松 Friday 研究生交流会全案","category":"活动与展陈","featured":false,"hasLive":true,"deliverables":"主视觉海报、四页阅读折页、双版投屏稿、门型展架","tools":"Photoshop、Illustrator、PowerPoint","impact":"覆盖报名前引流、入场取阅与农生环 B110 满座会场大屏投屏全链路落地","brief":"按“报名前快速决策、入场时细读嘉宾、落座后远距识别”三种场景，为同一场交流会重构整套传播物料。","summary":"针对学院研博会品牌活动“青松 Friday”第一期科研攻关，设计了主视觉海报（学院实景建筑与青松意象）、A5 四页阅读折页（封面交代主题时间，内页详述两位嘉宾研究方向与 Nature Communications 等代表成果，末页列全流程时间表与报名码），并为会场大屏独立重编 16:9 系列横版与深蓝双页嘉宾投屏稿。全部物料均已完成印刷并在学院大厅与会场落地使用。","cover":["friday-poster","live-friday-easel"],"strip":["friday-poster","friday-fold1","friday-fold2","friday-ppt-wide","live-friday-easel","live-friday-room"],"images":[["friday-poster","青松 Friday 研究生午间交流会竖版主海报，以校园建筑、松影与科研手账画面建立轻松交流氛围。"],["live-friday-easel","线下落地实拍：海报置于学院大厅木质画架，下方悬挂“请自取”透明袋供同学领取印刷折页。"],["live-friday-hand","线下落地实拍：第一期“科研攻关”印刷成品折页手持效果，浙大蓝眉栏与苍劲青松元素呼应。"],["friday-fold1","第一期四页阅读折页封面原稿，清晰呈现活动期次、嘉宾姓名、时间与农生环 B110 地点。"],["friday-fold2","第一期四页阅读折页内页（嘉宾介绍），按研究方向、荣誉资助与代表作结构化排版。"],["friday-fold4","第一期四页阅读折页末页，列出 11:25–13:00 完整时间表、交流提纲及扫码报名区。"],["live-friday-banner","线下落地实拍：电梯口门型展架，强化系列活动品牌辨识度。"],["live-friday-room","线下落地实拍：农生环 B 座 B110 会议室启动仪式现场，座无虚席，大屏投映系列主视觉。"],["friday-ppt-wide","16:9 系列居中投屏版原稿，适配大型会议室宽屏比例。"],["friday-ppt-guests","第一期深蓝双页投屏嘉宾页，精简文字体量以便后排观众一眼看清分享嘉宾与研究方向。"]]},{"id":"campaign","title":"世界土壤日、学院招新与官方邀请函","category":"活动与展陈","featured":false,"hasLive":true,"deliverables":"主题宣传海报、招新海报与上墙物料、双页官方邀请函","tools":"Photoshop、Illustrator","impact":"世界土壤日官微推文阅读 589；招新海报完成学院走廊实景张贴","brief":"用圆形剖面图像讲清“健康土壤造就健康城市”，以青绿水彩建筑塑造学院招新气质，并延展官方邀请函版式。","summary":"2025 世界土壤日海报将城市天际线、地表绿植与地下土层微生物剖面合于同一圆镜之内，兼具科普说明力与视觉识别度，对应推文获 589 次阅读；2026 研博会招新海报采用青绿水彩渲染学院大楼与手写题字，已完成走廊展架张贴；另为学院设计青绿山水烫金风格双页正式邀请函。","cover":["soil-poster","recruit-poster"],"strip":["soil-poster","recruit-poster","live-recruit","invite-cover"],"images":[["soil-poster","2025 世界土壤日海报（12 月 5 日），以圆形生态剖面直观阐释“健康土壤造就健康城市”。"],["soil-post","官微传播实绩：《世界土壤日｜厚植土壤根基，赋能绿色发展》，阅读量 589，赞 4。"],["recruit-poster","2026 浙江大学环境与资源学院研博会招新海报（青绿水彩版），融合学院大楼手绘与手写“招新”主标。"],["live-recruit","线下落地实拍：招新海报装裱于学院大厅走廊立架，现场引导新生扫码报名。"],["invite-cover","浙江大学环境与资源学院官方邀请函封面，青绿山水意境搭配烫金书法体“邀请函”框饰。"],["invite-inner","官方邀请函内页底版，淡雅山水与浅浮雕求是鹰暗纹为正文预留充足阅读留白。"]]},{"id":"chorus","title":"环资新生合唱赛双年度全套视觉","category":"活动与展陈","featured":true,"hasLive":true,"deliverables":"巨幅签到背景墙、门型展架、主海报、双页节目单、三档荣誉证书","tools":"Photoshop、Illustrator","impact":"连续承担 2025 与 2026 两届大型晚会主视觉落地，2025 合唱赛官微推文阅读 864","brief":"横跨 2025“绿色诗篇声韵远”与 2026“和鸣山海 声赴新程”两届合唱赛，完成从巨幅喷绘到纸质节目单与证书的整套延展。","summary":"2026 届以青绿山水、秋日银杏与声波金线为核心意象，统一制作临水报告厅外巨幅背景墙、门型展架、8 个研究所参演节目对齐排版双页节目单及一/二/三等奖荣誉证书；2025 届围绕“同心共筑美丽中国”主题，与凌恩生物联名制作竖版画架主海报及水墨烟波巨幅签到墙，配套官微回顾推文获 864 次阅读。","cover":["chorus26-backdrop","live-chorus26-wall"],"strip":["chorus26-backdrop","live-chorus26-wall","live-chorus26-stand","chorus26-prog1","chorus25-poster","live-chorus25-wall"],"images":[["chorus26-backdrop","2026“和鸣山海 声赴新程”新生合唱赛大型背景墙设计原稿，以青绿山峦、银杏枝叶与金色乐线呼应环资特色。"],["live-chorus26-wall","线下落地实拍：2026 合唱赛大型签到背景墙于紫金港校区临水报告厅外完整搭建。"],["live-chorus26-stand","线下落地实拍：2026 合唱赛门型展架，面向入场观众直观传达时间与合唱群像主题。"],["chorus26-prog1","2026 合唱赛双页节目单封面，沿用背景墙青绿山水与银杏视觉体系。"],["chorus26-prog2","2026 合唱赛节目单内页，将 8 个研究所的曲目、参演单位与人数按三列精准对齐。"],["chorus26-cert","2026 合唱赛荣誉证书（一等奖版），同步交付一、二、三等奖三套可直接打印套印版本。"],["chorus25-poster","2025“绿色诗篇声韵远 青春奋进梦起航”新生合唱赛主海报（凌恩生物联名），暖金朝阳与仙鹤山水意象。"],["live-chorus25-easel","线下落地实拍：2025 合唱赛竖版主海报展板立于报告厅木质画架。"],["chorus25-backdrop","2025 合唱赛水墨烟波巨幅签到背景墙设计原稿。"],["live-chorus25-wall","线下落地实拍：2025 合唱赛临水报告厅外大型水墨背景墙与颁奖席实景。"],["chorus25-post","官微传播实绩：《绿色诗篇声韵远，青春奋进梦起航》合唱赛回顾推文，阅读量 864，赞 8。"]]},{"id":"exhibition","title":"首届科技绘图大赛展陈设计","category":"活动与展陈","featured":false,"hasLive":true,"deliverables":"整组线下展板主版面、奖项分级编排、官微展示推文","tools":"Illustrator、Photoshop","impact":"牵头落地首届大赛整组线下展陈，线上获奖展示推文阅读 517","brief":"牵头完成首届“环析至理，资绘宏图”最美科技绘图大赛展板设计，用统一秩序容纳风格各异的科研作品。","summary":"作为研博会宣传部干事牵头承担首届最美科技绘图大赛（美格基因支持）获奖作品展板设计与制作。版面上部设置精神宣导与赛事背景区，下部按一、二等奖分级编排各作者科研图稿，通过统一作者名牌、图框比例与说明层级，使电化学、生态遥感、分子机制等迥异画风在展厅中呈现整洁克制的观看体验。","cover":["exhibit-board","live-exhibit-hall"],"strip":["exhibit-board","live-exhibit-hall","exhibit-post"],"images":[["exhibit-board","首届“环析至理，资绘宏图”2026 最美科技绘图大赛展板高清设计原稿，按一、二等奖网格化统筹编排。"],["live-exhibit-hall","线下落地实拍：整组五幅科技绘图获奖作品展板在学院展厅并排落成，供师生驻足对比观摩。"],["exhibit-post","官微传播实绩：《学术活动｜首届“环析至理，资绘宏图”最美科技绘图比赛获奖作品展示》，阅读 517，赞 3。"]]},{"id":"gala","title":"新年晚会祝福片剪辑与校际交流","category":"活动与展陈","featured":false,"hasLive":true,"deliverables":"晚会开幕祝福视频成片、海外学子与校际祝福视频及邀请函","tools":"Premiere Pro、Photoshop","impact":"成片于 2026 环资新年盛典开幕式大屏正式播映，完成跨校及海外祝福联动","brief":"整合学院领导、各班同学与海外学子多来源视频素材剪辑开幕成片，并制作新年晚会海外学子邀请函。","summary":"负责 2026 年“环聚山河韵，资泽贺锦年”环资学院新年晚会开场祝福视频剪辑，将多设备录制的学院领导寄语与各班级祝福片段统一节奏、配乐与视觉包装，于晚会开幕式现场大屏播映；同步承担向重庆大学环境与生态学院致送新年祝福的校际交流视频剪辑，以及面向海外学子的晚会祝福征集邀请函设计。","cover":["gala-stage","gala-video"],"strip":["gala-stage","gala-video","gala-invite","gala-invite-txt"],"images":[["gala-stage","现场实拍：2026 年“环聚山河韵，资泽贺锦年”浙江大学环境与资源学院新年盛典晚会主舞台。"],["gala-video","开幕祝福视频成片片头画面：2026 指针倒计时动态视觉与学院标识封装。"],["gala-invite","2026 环资学院新年晚会海外学子祝福视频征集邀请函封面，融合传统云纹与新年锦绣色系。"],["gala-invite-txt","海外学子祝福征集邀请函正文页，规范编排信函体例与学院标识落款。"]]}];
+const onsiteGallery = [{"img":"live-chorus26-wall","project":"chorus","label":"2026 合唱赛巨幅签到背景墙","place":"紫金港临水报告厅","wide":true},{"img":"live-chorus25-wall","project":"chorus","label":"2025 合唱赛水墨烟波签到背景墙","place":"紫金港临水报告厅","wide":true},{"img":"live-friday-room","project":"friday","label":"青松 Friday 启动仪式大屏现场","place":"农生环 B110 会议室","wide":false},{"img":"live-friday-easel","project":"friday","label":"青松 Friday 画架海报与自取折页","place":"农生环学院大厅","wide":false},{"img":"live-friday-hand","project":"friday","label":"青松 Friday 四页印刷折页成品","place":"活动现场分发","wide":false},{"img":"live-chorus26-stand","project":"chorus","label":"2026 合唱赛门型展架","place":"报告厅入场通道","wide":false},{"img":"live-recruit","project":"campaign","label":"2026 研博会青绿水彩招新海报","place":"学院大厅立架","wide":false},{"img":"live-friday-banner","project":"friday","label":"青松 Friday 电梯口门型展架","place":"学院电梯厅","wide":false},{"img":"live-exhibit-hall","project":"exhibition","label":"首届科技绘图大赛整组获奖展板","place":"学院线下展厅","wide":true},{"img":"gala-stage","project":"gala","label":"2026 新年盛典开幕视频播映现场","place":"学院新年晚会","wide":true}];
+const heroWorlds = [{"id":"seasons","tab":"二十四节气海报","mode":"triptych","project":"season","items":[{"img":"season-spring","name":"立春","note":"官微二十四节气栏目（第 5 期）"},{"img":"season-insects","name":"惊蛰","note":"官微二十四节气栏目（第 6 期）"},{"img":"season-snow","name":"小雪","note":"官微二十四节气栏目（第 2 期）"}]},{"id":"science","tab":"科研机制与摘要","mode":"single","project":"lab","items":[{"img":"lab-cosmos","project":"lab","name":"宇宙微生物摘要图","note":"课题组科研摘要图（第五版，AI 矢量源稿）"},{"img":"thesis-metabolism","project":"thesis","name":"细胞代谢全图","note":"个人学位论文：完整细胞代谢与根际互作重建"},{"img":"comm-ns8","project":"commission","name":"内生菌 NS8 摘要图","note":"协作论文双模块 Graphical Abstract"}]},{"id":"onsite","tab":"大型活动落地","mode":"single","project":"chorus","items":[{"img":"live-chorus26-wall","project":"chorus","name":"2026 合唱赛背景墙","note":"紫金港校区临水报告厅外大型签到墙实拍"},{"img":"live-friday-easel","project":"friday","name":"青松 Friday 展陈","note":"农生环大厅画架海报与印刷折页自取袋实拍"},{"img":"live-chorus25-wall","project":"chorus","name":"2025 合唱赛水墨墙","note":"绿色诗篇声韵远大型舞台外签到墙实拍"}]}];
+
+(() => {
+  'use strict';
+
+  const imgSrc = key => portfolioImages[key] || '';
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined && text !== null) n.textContent = text;
+    return n;
+  };
+
+  // --- Lightbox Viewer ---
+  const viewer = document.getElementById('viewer');
+  const vTitle = document.getElementById('viewer-title');
+  const vSummary = document.getElementById('viewer-summary');
+  const vStage = document.getElementById('viewer-stage');
+  const vImg = document.getElementById('viewer-image');
+  const vCap = document.getElementById('viewer-caption');
+  const vIdx = document.getElementById('viewer-index');
+  const vThumbs = document.getElementById('viewer-thumbs');
+  const vZoom = document.getElementById('viewer-zoom');
+  const vPrev = viewer.querySelector('[data-prev]');
+  const vNext = viewer.querySelector('[data-next]');
+  const vClose = viewer.querySelector('[data-close]');
+
+  let activeProject = null;
+  let activeIndex = 0;
+  let lastFocus = null;
+  let prevOverflow = '';
+
+  function setZoom(flag) {
+    vStage.classList.toggle('is-zoomed', flag);
+    vZoom.setAttribute('aria-pressed', String(flag));
+    vZoom.textContent = flag ? '适配视口' : '放大细节';
+    if (flag) {
+      vStage.scrollTop = 0;
+      vStage.scrollLeft = Math.max(0, (vStage.scrollWidth - vStage.clientWidth) / 2);
+    }
+  }
+
+  function showPlate(idx) {
+    const imgs = activeProject.images;
+    activeIndex = (idx + imgs.length) % imgs.length;
+    const [key, desc] = imgs[activeIndex];
+    setZoom(false);
+    vImg.src = imgSrc(key);
+    vImg.alt = desc;
+    vCap.textContent = desc;
+    vIdx.textContent = (activeIndex + 1) + ' / ' + imgs.length;
+    vPrev.disabled = vNext.disabled = imgs.length <= 1;
+    Array.from(vThumbs.children).forEach((btn, i) => {
+      if (i === activeIndex) {
+        btn.setAttribute('aria-current', 'true');
+        btn.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      } else {
+        btn.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  function openProject(projectId, initialKey) {
+    const p = projects.find(item => item.id === projectId);
+    if (!p) return;
+    activeProject = p;
+    vTitle.textContent = p.title;
+    vSummary.textContent = p.summary;
+
+    vThumbs.replaceChildren(...p.images.map(([key, desc], idx) => {
+      const b = el('button', 'v-thumb');
+      b.type = 'button';
+      b.setAttribute('aria-label', '查看第 ' + (idx + 1) + ' 张：' + desc);
+      const im = el('img');
+      im.src = imgSrc(key);
+      im.alt = '';
+      b.append(im);
+      b.addEventListener('click', () => showPlate(idx));
+      return b;
+    }));
+    vThumbs.hidden = p.images.length <= 1;
+
+    const startIdx = initialKey ? p.images.findIndex(([k]) => k === initialKey) : 0;
+    showPlate(Math.max(0, startIdx));
+
+    if (!viewer.open) {
+      lastFocus = document.activeElement;
+      prevOverflow = document.documentElement.style.overflow;
+      document.documentElement.style.overflow = 'hidden';
+      viewer.showModal();
+      vClose.focus({ preventScroll: true });
+    }
+  }
+
+  vZoom.addEventListener('click', () => setZoom(!vStage.classList.contains('is-zoomed')));
+  vStage.addEventListener('click', e => {
+    if (e.target === vImg) setZoom(!vStage.classList.contains('is-zoomed'));
+  });
+  vPrev.addEventListener('click', () => showPlate(activeIndex - 1));
+  vNext.addEventListener('click', () => showPlate(activeIndex + 1));
+  vClose.addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', e => {
+    if (e.target !== viewer) return;
+    const r = viewer.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) viewer.close();
+  });
+  viewer.addEventListener('close', () => {
+    document.documentElement.style.overflow = prevOverflow;
+    setZoom(false);
+    if (lastFocus && lastFocus.isConnected) lastFocus.focus({ preventScroll: true });
+  });
+  viewer.addEventListener('keydown', e => {
+    if (!activeProject || activeProject.images.length <= 1 || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      e.preventDefault();
+      showPlate(activeIndex + (e.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+
+  // --- Hero 3-World Switcher ---
+  const heroTabs = Array.from(document.querySelectorAll('.world-tab'));
+  const heroCanvas = document.getElementById('hero-canvas');
+  const heroName = document.getElementById('hero-item-name');
+  const heroNote = document.getElementById('hero-item-note');
+  const heroSubs = document.getElementById('hero-sub-switches');
+  let curWorld = 0;
+  let curSub = 0;
+
+  function renderHero() {
+    const w = heroWorlds[curWorld];
+    const activeItem = w.items[curSub];
+    heroTabs.forEach((t, i) => t.setAttribute('aria-selected', String(i === curWorld)));
+    heroName.textContent = activeItem.name;
+    heroNote.textContent = activeItem.note;
+
+    if (w.mode === 'triptych') {
+      const wrap = el('div', 'triptych');
+      const positions = ['center', 'right', 'left'];
+      w.items.forEach((item, idx) => {
+        const btn = el('button', 'triptych-btn');
+        btn.type = 'button';
+        const offset = (idx - curSub + w.items.length) % w.items.length;
+        btn.dataset.pos = positions[offset];
+        btn.setAttribute('aria-label', '放大查看' + item.name);
+        const im = el('img');
+        im.src = imgSrc(item.img);
+        im.alt = item.name;
+        btn.append(im);
+        btn.addEventListener('click', () => openProject(item.project || w.project, item.img));
+        wrap.append(btn);
+      });
+      heroCanvas.replaceChildren(wrap);
+    } else {
+      const btn = el('button', 'single-stage-btn');
+      btn.type = 'button';
+      btn.setAttribute('aria-label', '放大查看' + activeItem.name);
+      const im = el('img');
+      im.src = imgSrc(activeItem.img);
+      im.alt = activeItem.name;
+      btn.append(im);
+      btn.addEventListener('click', () => openProject(activeItem.project || w.project, activeItem.img));
+      heroCanvas.replaceChildren(btn);
+    }
+
+    heroSubs.replaceChildren(...w.items.map((item, idx) => {
+      const b = el('button', '', item.name);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(idx === curSub));
+      b.addEventListener('click', () => { curSub = idx; renderHero(); });
+      return b;
+    }));
+  }
+
+  heroTabs.forEach((t, i) => t.addEventListener('click', () => {
+    curWorld = i;
+    curSub = 0;
+    renderHero();
+  }));
+  renderHero();
+
+  // --- Works Gallery ---
+  const worksGrid = document.getElementById('works-grid');
+  const workFilters = document.getElementById('work-filters');
+
+  function buildCard(p) {
+    const card = el('article', 'plate-card' + (p.featured ? ' is-featured' : ''));
+    const media = el('div', 'plate-media');
+
+    if (p.isComparison) {
+      const box = el('div', 'compare-box');
+      const imgBefore = el('img');
+      imgBefore.src = imgSrc('spec-before');
+      imgBefore.alt = '植物样本原始地面照片';
+      const afterWrap = el('div', 'compare-after-wrap');
+      const imgAfter = el('img');
+      imgAfter.src = imgSrc('spec-after');
+      imgAfter.alt = 'Photoshop 抠图修边纯黑背景成图';
+      afterWrap.append(imgAfter);
+      const divider = el('div', 'compare-divider');
+      const handle = el('span', 'compare-handle', '↔');
+      handle.setAttribute('aria-hidden', 'true');
+      divider.append(handle);
+      const lblL = el('span', 'compare-label left', '原始实拍');
+      const lblR = el('span', 'compare-label right', 'PS 精修成图');
+      const range = el('input', 'compare-range');
+      range.type = 'range';
+      range.min = '5';
+      range.max = '95';
+      range.value = '52';
+      range.setAttribute('aria-label', '左右拖动对比植物样本抠图前后效果');
+      const syncSlider = val => {
+        afterWrap.style.clipPath = `inset(0 0 0 ${val}%)`;
+        divider.style.left = val + '%';
+      };
+      range.addEventListener('input', () => syncSlider(range.value));
+      box.append(imgBefore, afterWrap, divider, lblL, lblR, range);
+      media.append(box, el('span', 'compare-hint', '左右拖动中线，直接比对抠图修边与换底细节'));
+    } else {
+      const layout = p.cover.length === 1 ? 'single' : (p.cover.length === 2 ? 'pair' : 'montage');
+      const heroBtn = el('button', 'plate-hero ' + layout);
+      heroBtn.type = 'button';
+      heroBtn.setAttribute('aria-haspopup', 'dialog');
+      heroBtn.setAttribute('aria-label', '放大细览：' + p.title);
+      p.cover.forEach(k => {
+        const im = el('img');
+        im.src = imgSrc(k);
+        im.alt = p.title;
+        im.loading = 'lazy';
+        heroBtn.append(im);
+      });
+      heroBtn.addEventListener('click', () => openProject(p.id, p.cover[0]));
+      media.append(heroBtn);
+    }
+
+    if (p.strip && p.strip.length > 1) {
+      const strip = el('div', 'plate-strip');
+      p.strip.forEach(k => {
+        const tb = el('button', 'strip-thumb');
+        tb.type = 'button';
+        tb.setAttribute('aria-label', '在详情中查看该图版');
+        const im = el('img');
+        im.src = imgSrc(k);
+        im.alt = '';
+        im.loading = 'lazy';
+        tb.append(im);
+        tb.addEventListener('click', () => openProject(p.id, k));
+        strip.append(tb);
+      });
+      media.append(strip);
+    }
+
+    const body = el('div', 'plate-body');
+    const top = el('div');
+    const tags = el('div', 'plate-tags');
+    tags.append(el('span', 'tag-cat', p.category));
+    if (p.hasLive) tags.append(el('span', 'tag-live', '含线下落地实拍'));
+    top.append(tags, el('h3', '', p.title), el('p', 'plate-brief', p.brief));
+
+    const specs = el('dl', 'spec-list');
+    [
+      ['交付形态', p.deliverables],
+      ['核心工具', p.tools],
+      ['成果实绩', p.impact]
+    ].forEach(([k, v]) => {
+      const row = el('div', 'spec-row');
+      row.append(el('dt', '', k), el('dd', '', v));
+      specs.append(row);
+    });
+
+    const foot = el('div', 'plate-foot');
+    const openBtn = el('button', 'open-plate-btn', '细览全套图版');
+    openBtn.type = 'button';
+    openBtn.setAttribute('aria-haspopup', 'dialog');
+    openBtn.addEventListener('click', () => openProject(p.id));
+    foot.append(openBtn, el('span', 'plate-count', '共 ' + p.images.length + ' 帧'));
+
+    body.append(top, specs, foot);
+    card.append(media, body);
+    return card;
+  }
+
+  const cats = ['全部', '科研制图', '活动与展陈', '官微与科普'];
+  const allCards = projects.map(buildCard);
+  const filterBtns = cats.map(cat => {
+    const count = cat === '全部' ? projects.length : projects.filter(p => p.category === cat).length;
+    const b = el('button', 'work-filter', `${cat}（${count}）`);
+    b.type = 'button';
+    b.setAttribute('aria-controls', 'works-grid');
+    b.addEventListener('click', () => applyFilter(cat));
+    return b;
+  });
+
+  function applyFilter(cat) {
+    filterBtns.forEach((b, i) => {
+      const active = cats[i] === cat;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    const visible = [];
+    allCards.forEach((card, i) => {
+      if (cat === '全部' || projects[i].category === cat) {
+        visible.push([card, projects[i]]);
+      }
+    });
+    visible.forEach(([card, p], idx) => {
+      if (cat === '全部') {
+        card.classList.toggle('is-featured', Boolean(p.featured));
+      } else {
+        // Balanced parity in filtered views: odd count -> first item wide; even count -> clean 2-col pairs
+        card.classList.toggle('is-featured', visible.length % 2 === 1 && idx === 0);
+      }
+    });
+    worksGrid.replaceChildren(...visible.map(([c]) => c));
+  }
+
+  workFilters.replaceChildren(...filterBtns);
+  applyFilter('全部');
+
+  // --- Onsite Landing Gallery ---
+  const onsiteEl = document.getElementById('onsite-grid');
+  onsiteEl.replaceChildren(...onsiteGallery.map(item => {
+    const b = el('button', 'onsite-item' + (item.wide ? ' is-wide' : ''));
+    b.type = 'button';
+    b.setAttribute('aria-haspopup', 'dialog');
+    const ph = el('span', 'onsite-photo');
+    const im = el('img');
+    im.src = imgSrc(item.img);
+    im.alt = item.label;
+    im.loading = 'lazy';
+    ph.append(im);
+    const cap = el('span', 'onsite-cap');
+    cap.append(el('strong', '', item.label), el('span', '', item.place));
+    b.append(ph, cap);
+    b.addEventListener('click', () => openProject(item.project, item.img));
+    return b;
+  }));
+
+  // --- Role Deep Links ---
+  document.querySelectorAll('[data-open]').forEach(btn => {
+    btn.addEventListener('click', () => openProject(btn.dataset.open));
+  });
+})();
+</script>
+</body>
+</html>
